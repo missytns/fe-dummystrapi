@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #db4444;
+  --color-primary-hover: #c83b3b;
+  --color-surface: #f5f5f5;
+  --color-muted: #8d8d8d;
+  --color-border: #e8e8e8;
+  --color-star: #ffbd00;
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
